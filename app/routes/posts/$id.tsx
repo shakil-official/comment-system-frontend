@@ -88,7 +88,7 @@ export default function PostDetail() {
 
         dispatch(fetchPostAndCommentsStart({postId: id}));
 
-        const newSocket = io(import.meta.env.VITE_API_SOCKET);
+        const newSocket = io('https://comment-system-backend-l30w.onrender.com');
         setSocket(newSocket);
         newSocket.emit("joinPost", id);
 
